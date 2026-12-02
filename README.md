@@ -40,7 +40,7 @@ python3 -m http.server 8000
 ## Project Structure
 
 ```text
-hover-menue/
+hover-menu/
 ├── index.html            # the menu (one list, eight planets)
 ├── preview.jpg           # screenshot used in this README
 ├── icon.png              # favicon
